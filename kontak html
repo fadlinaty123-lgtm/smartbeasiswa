@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Smart Beasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Smart Beasiswa</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="informasi.html">Informasi</a>
+        <a href="persyaratan.html">Persyaratan</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+</header>
+
+<main class="hero">
+    <h1>Hubungi Kami</h1>
+
+    <p>Jika ada pertanyaan mengenai informasi beasiswa, silakan hubungi kami.</p>
+
+    <h3>Email</h3>
+    <p>smartbeasiswa@email.com</p>
+
+    <br>
+
+    <h3>Alamat</h3>
+    <p>Yogyakarta, Indonesia</p>
+
+    <br>
+
+    <h3>Layanan Informasi</h3>
+    <p>Senin - Jumat, pukul 08.00 - 16.00 WIB</p>
+</main>
+
+<footer>
+    <p>© 2026 Smart Beasiswa</p>
+</footer>
+
+</body>
+</html>
