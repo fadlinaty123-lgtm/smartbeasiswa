@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Beasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>Smart Beasiswa</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="informasi.html">Informasi</a>
+            <a href="persyaratan.html">Persyaratan</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <h1>Selamat Datang di Smart Beasiswa</h1>
+        <p>Temukan informasi beasiswa dan peluang pendidikan
+        untuk masa depan yang lebih baik.</p>
+
+        <a class="tombol" href="informasi.html">
+            Lihat Informasi Beasiswa
+        </a>
+    </main>
+
+    <footer>
+        <p>© 2026 Smart Beasiswa</p>
+    </footer>
+
+</body>
+</html>
