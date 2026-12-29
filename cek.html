@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cek Kelayakan Beasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Smart Beasiswa</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="informasi.html">Informasi</a>
+        <a href="persyaratan.html">Persyaratan</a>
+        <a href="cek.html">Cek Kelayakan</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+</header>
+
+<main class="hero">
+    <h1>Cek Kelayakan Beasiswa</h1>
+    <p>Jawab pertanyaan berikut untuk melakukan simulasi kelayakan.</p>
+
+    <h3>Apakah kamu mahasiswa aktif?</h3>
+    <select id="aktif">
+        <option value="ya">Ya</option>
+        <option value="tidak">Tidak</option>
+    </select>
+
+    <br><br>
+
+    <h3>Apakah kondisi ekonomi membutuhkan bantuan?</h3>
+    <select id="ekonomi">
+        <option value="ya">Ya</option>
+        <option value="tidak">Tidak</option>
+    </select>
+
+    <br><br>
+
+    <h3>Apakah dokumen persyaratan sudah lengkap?</h3>
+    <select id="dokumen">
+        <option value="ya">Ya</option>
+        <option value="tidak">Tidak</option>
+    </select>
+
+    <br><br>
+
+    <button class="tombol" onclick="cekBeasiswa()">
+        Periksa Kelayakan
+    </button>
+
+    <h3 id="hasil"></h3>
+</main>
+
+<footer>
+    <p>© 2026 Smart Beasiswa</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
