@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #263238;
+}
+
+header {
+    background-color: #174b3a;
+    color: white;
+    padding: 22px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b9e7cb;
+}
+
+.hero {
+    text-align: center;
+    padding: 130px 20px;
+    min-height: 500px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: #174b3a;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.tombol {
+    display: inline-block;
+    background-color: #174b3a;
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.tombol:hover {
+    background-color: #267653;
+}
+
+footer {
+    background-color: #174b3a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+/* Tampilan halaman beasiswa */
+
+main {
+    background-color: white;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 50px 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+main h1 {
+    margin-bottom: 20px;
+}
+
+main h3 {
+    color: #174b3a;
+    margin-bottom: 10px;
+}
+
+select {
+    padding: 12px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#hasil {
+    margin-top: 25px;
+}
