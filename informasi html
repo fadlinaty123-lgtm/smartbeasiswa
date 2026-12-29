@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Beasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Smart Beasiswa</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="informasi.html">Informasi</a>
+        <a href="persyaratan.html">Persyaratan</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+</header>
+
+<main class="hero">
+    <h1>Informasi Beasiswa</h1>
+    <p>Berikut beberapa informasi program beasiswa:</p>
+
+    <h3>1. Beasiswa Prestasi</h3>
+    <p>Beasiswa untuk mahasiswa yang memiliki prestasi akademik.</p>
+
+    <br>
+
+    <h3>2. Beasiswa Kurang Mampu</h3>
+    <p>Bantuan pendidikan bagi mahasiswa dari keluarga dengan keterbatasan ekonomi.</p>
+
+    <br>
+
+    <h3>3. Beasiswa KIP Kuliah</h3>
+    <p>Bantuan biaya pendidikan bagi mahasiswa yang memenuhi ketentuan program KIP Kuliah.</p>
+</main>
+
+<footer>
+    <p>© 2026 Smart Beasiswa</p>
+</footer>
+
+</body>
+</html>
